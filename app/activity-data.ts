@@ -279,4 +279,11 @@ export const activities: Activity[] = [
   { year: "2026", date: "7 Oct 2026", category: "international", title: "「현대 한국의 풀뿌리 민족 정체성과 민족주의, 그리고 일본군 ‘위안부’」 Eötvös Loránd University 강연", copy: "FCWM을 대표해 한길수 교수가 Eötvös Loránd University에서 “Contemporary Korean Grassroots National Identities and Nationalism, and the Japanese Military ‘Comfort Women’”를 주제로 강연했습니다. 현대 한국의 풀뿌리 민족 정체성과 민족주의, 그리고 일본군 ‘위안부’ 문제를 둘러싼 시민사회의 기억과 실천을 살펴봤습니다.", photos: [
     { src: "https://images.fcwmelbourne.org/events/2026/eotvos-lorand-university-presentation/01-website-screenshot.webp", alt: "Eötvös Loránd University 강연 관련 웹사이트 화면" },
   ] },
+  { year: "2026", date: "22 Nov 2026", category: "community", title: "2026 정기총회 주최", copy: "정기총회를 통해 회원들과 활동을 공유하고 다음 해 계획을 논의했으며, 새로운 회원들을 환영하고 이야기를 나누는 시간을 가졌습니다.", photos: [
+    { src: "https://images.fcwmelbourne.org/events/2026/2026-agm/agm-1.webp", alt: "2026 정기총회 활동 모습 1" },
+    { src: "https://images.fcwmelbourne.org/events/2026/2026-agm/group-picture.webp", alt: "2026 정기총회 단체사진" },
+    { src: "https://images.fcwmelbourne.org/events/2026/2026-agm/2026-agm-poster.webp", alt: "2026 정기총회 포스터" },
+    { src: "https://images.fcwmelbourne.org/events/2026/2026-agm/agm-2.webp", alt: "2026 정기총회 활동 모습 2" },
+    { src: "https://images.fcwmelbourne.org/events/2026/2026-agm/agm-3.webp", alt: "2026 정기총회 활동 모습 3" },
+  ] },
 ];
