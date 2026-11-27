@@ -279,7 +279,7 @@ export const activities: Activity[] = [
   { year: "2026", date: "7 Oct 2026", category: "international", title: "「현대 한국의 풀뿌리 민족 정체성과 민족주의, 그리고 일본군 ‘위안부’」 Eötvös Loránd University 강연", copy: "FCWM을 대표해 한길수 교수가 Eötvös Loránd University에서 “Contemporary Korean Grassroots National Identities and Nationalism, and the Japanese Military ‘Comfort Women’”를 주제로 강연했습니다. 현대 한국의 풀뿌리 민족 정체성과 민족주의, 그리고 일본군 ‘위안부’ 문제를 둘러싼 시민사회의 기억과 실천을 살펴봤습니다.", photos: [
     { src: "https://images.fcwmelbourne.org/events/2026/eotvos-lorand-university-presentation/01-website-screenshot.webp", alt: "Eötvös Loránd University 강연 관련 웹사이트 화면" },
   ] },
-  { year: "2026", date: "Nov 2026", category: "education", title: "일본군 ‘위안부’ 역사 글쓰기·영상 제작 공모전", copy: "멜번에 거주하는 청소년들이 일본군 ‘위안부’ 피해자들의 목소리에 귀 기울이고, 그 역사를 자신만의 시선으로 글과 영상에 담아 나눌 수 있도록 공모전을 열었습니다. 정기총회에는 공모전에 참여한 청소년들을 초대해 수상작을 낭독하고 그 이야기를 회원들과 함께 나눴습니다.", photos: [
+  { year: "2026", date: "Nov 2026", category: "education", title: "일본군 ‘위안부’ 역사 글쓰기·영상 제작 공모전", copy: "멜번에 거주하는 청소년들이 일본군 ‘위안부’ 피해자들의 목소리에 귀 기울이고, 그 역사를 자신만의 시선으로 글과 영상에 담아 나눌 수 있도록 공모전을 열었습니다. 2026년 정기총회에서 공모전에 참여한 청소년들을 초대해 수상작을 낭독하고 그 이야기를 회원들과 함께 나눴습니다.", photos: [
     { src: "https://images.fcwmelbourne.org/events/2026/writing-contest/winner3.webp", alt: "글쓰기·영상 제작 공모전 수상자 사진" },
     { src: "https://images.fcwmelbourne.org/events/2026/writing-contest/writing-contest-poster.webp", alt: "글쓰기·영상 제작 공모전 포스터" },
     { src: "https://images.fcwmelbourne.org/events/2026/writing-contest/winner.webp", alt: "글쓰기·영상 제작 공모전 수상자 사진" },
